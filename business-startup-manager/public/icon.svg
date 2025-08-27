@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#667eea" rx="64"/>
+  
+  <!-- Building Icon -->
+  <g fill="white" transform="translate(128, 96)">
+    <!-- Main Building -->
+    <rect x="64" y="80" width="128" height="240" fill="white"/>
+    
+    <!-- Windows -->
+    <rect x="80" y="100" width="24" height="24" fill="#667eea"/>
+    <rect x="112" y="100" width="24" height="24" fill="#667eea"/>
+    <rect x="144" y="100" width="24" height="24" fill="#667eea"/>
+    
+    <rect x="80" y="140" width="24" height="24" fill="#667eea"/>
+    <rect x="112" y="140" width="24" height="24" fill="#667eea"/>
+    <rect x="144" y="140" width="24" height="24" fill="#667eea"/>
+    
+    <rect x="80" y="180" width="24" height="24" fill="#667eea"/>
+    <rect x="112" y="180" width="24" height="24" fill="#667eea"/>
+    <rect x="144" y="180" width="24" height="24" fill="#667eea"/>
+    
+    <!-- Door -->
+    <rect x="112" y="260" width="32" height="60" fill="#667eea"/>
+    
+    <!-- Side Buildings -->
+    <rect x="20" y="120" width="40" height="200" fill="#fbbf24"/>
+    <rect x="196" y="140" width="40" height="180" fill="#10b981"/>
+    
+    <!-- Roof Elements -->
+    <polygon points="64,80 128,40 192,80" fill="#fbbf24"/>
+    <rect x="120" y="50" width="16" height="30" fill="#ef4444"/>
+  </g>
+  
+  <!-- Progress Circle -->
+  <g transform="translate(350, 350)">
+    <circle cx="0" cy="0" r="60" fill="none" stroke="white" stroke-width="8"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#10b981" stroke-width="8" 
+            stroke-dasharray="251.2" stroke-dashoffset="125.6" transform="rotate(-90)"/>
+    <text x="0" y="8" text-anchor="middle" fill="white" font-family="sans-serif" font-size="24" font-weight="bold">50%</text>
+  </g>
+  
+  <!-- Checkmark -->
+  <g transform="translate(400, 150)">
+    <circle cx="0" cy="0" r="40" fill="#10b981"/>
+    <polyline points="-15,-5 -5,10 20,-15" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

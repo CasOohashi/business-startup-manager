@@ -1,0 +1,18 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+    <rect width="100%" height="100%" fill="#667eea" rx="64"/>
+    <g fill="white" transform="translate(128, 96)">
+      <!-- Building -->
+      <rect x="64" y="76.8" width="128" height="230.4" fill="white"/>
+      <!-- Windows -->
+      <rect x="76.8" y="97.28" width="23.04" height="23.04" fill="#667eea"/>
+      <rect x="107.52" y="97.28" width="23.04" height="23.04" fill="#667eea"/>
+      <rect x="138.24" y="97.28" width="23.04" height="23.04" fill="#667eea"/>
+      <!-- Progress Circle -->
+      <circle cx="204.8" cy="204.8" r="30.72" fill="none" stroke="white" stroke-width="5.12"/>
+      <circle cx="204.8" cy="204.8" r="30.72" fill="none" stroke="#10b981" 
+              stroke-width="5.12" stroke-dasharray="96.256" 
+              stroke-dashoffset="48.128" transform="rotate(-90 204.8 204.8)"/>
+    </g>
+    <text x="256" y="358.4" text-anchor="middle" fill="white" 
+          font-family="sans-serif" font-size="61.44" font-weight="bold">開業</text>
+  </svg>
